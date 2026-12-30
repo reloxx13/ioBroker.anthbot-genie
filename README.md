@@ -468,6 +468,6 @@ Older changelog entries are archived in [CHANGELOG_OLD.md](CHANGELOG_OLD.md).
 
 MIT License
 
-Copyright (c) 2026 reloxx13
+Copyright (c) 2026-2027 reloxx13
 
 See [LICENSE](LICENSE) for details.
